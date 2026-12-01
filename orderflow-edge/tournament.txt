@@ -1,22 +1,22 @@
-BTCUSDT: 1855 days, 2021-11-01 → 2026-11-29
-ETHUSDT: 1855 days, 2021-11-01 → 2026-11-29
-SOLUSDT: 1855 days, 2021-11-01 → 2026-11-29
-BNBUSDT: 1855 days, 2021-11-01 → 2026-11-29
-XRPUSDT: 1855 days, 2021-11-01 → 2026-11-29
-DOGEUSDT: 1855 days, 2021-11-01 → 2026-11-29
-ADAUSDT: 1855 days, 2021-11-01 → 2026-11-29
-LINKUSDT: 1855 days, 2021-11-01 → 2026-11-29
-LTCUSDT: 1855 days, 2021-11-01 → 2026-11-29
-TRXUSDT: 1855 days, 2021-11-01 → 2026-11-29
-🏁 Strategy tournament · paper ₹8,000 each · day 28 (since 2026-11-01) · data to 2026-11-29
+BTCUSDT: 1826 days, 2021-12-01 → 2026-11-30
+ETHUSDT: 1826 days, 2021-12-01 → 2026-11-30
+SOLUSDT: 1826 days, 2021-12-01 → 2026-11-30
+BNBUSDT: 1826 days, 2021-12-01 → 2026-11-30
+XRPUSDT: 1826 days, 2021-12-01 → 2026-11-30
+DOGEUSDT: 1826 days, 2021-12-01 → 2026-11-30
+ADAUSDT: 1826 days, 2021-12-01 → 2026-11-30
+LINKUSDT: 1826 days, 2021-12-01 → 2026-11-30
+LTCUSDT: 1826 days, 2021-12-01 → 2026-11-30
+TRXUSDT: 1826 days, 2021-12-01 → 2026-11-30
+🏁 Strategy tournament · paper ₹8,000 each · day 29 (since 2026-11-01) · data to 2026-11-30
 
 #  strategy                             value    total   today   backtest: CAGR / worst drop
-1  RSI-2 dip buyer (BTC/ETH)            8,173   +2.17%  +0.00%   7.0% / -15.9%
-2  Top-3 rotation                       7,800   -2.49%  +0.00%   22.7% / -50.6%
-3  Combo trend (tested winner)          7,745   -3.19%  +0.00%   24.6% / -26.8%
-4  Volatility-sized trend               7,650   -4.38%  +0.00%   23.7% / -25.9%
-5  Top-1 moonshot (aggressive)          7,527   -5.91%  +0.00%   11.2% / -71.2%
-6  Equal-weight hold (10 coins)         6,253  -21.84%  -1.53%   20.9% / -62.9%
-7  Buy & hold BTC                       6,122  -23.47%  -0.92%   23.5% / -53.0%
+1  RSI-2 dip buyer (BTC/ETH)            8,173   +2.17%  +0.00%   7.1% / -15.9%
+2  Top-3 rotation                       7,800   -2.49%  +0.00%   24.4% / -50.5%
+3  Combo trend (tested winner)          7,745   -3.19%  +0.00%   25.1% / -26.8%
+4  Volatility-sized trend               7,650   -4.38%  +0.00%   24.5% / -25.9%
+5  Top-1 moonshot (aggressive)          7,527   -5.91%  +0.00%   15.2% / -67.0%
+6  Equal-weight hold (10 coins)         6,278  -21.52%  +0.41%   32.2% / -62.9%
+7  Buy & hold BTC                       6,188  -22.65%  +1.08%   38.0% / -53.0%
 
 A few weeks of results are mostly luck; judge after 2–3 months. Paper only, not financial advice.
