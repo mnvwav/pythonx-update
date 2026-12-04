@@ -1,18 +1,18 @@
-Binance price-error scan, 2026-12-03 16:29 UTC, via https://data-api.binance.vision/api/v3
+Binance price-error scan, 2026-12-04 22:04 UTC, via https://data-api.binance.vision/api/v3
 
-=== 1798 scans in 30 min (0 failed requests) ===
-10 opportunities; 10 with at least 10 USDT of depth at the quoted prices.
-Median length 18.8 s; median edge 0.101%
+=== 1311 scans in 30 min (0 failed requests) ===
+44 opportunities; 15 with at least 10 USDT of depth at the quoted prices.
+Median length 5.4 s; median edge 0.047%
 Top 10 by edge × size:
-  USDT→BNB→THB→USDT              +0.246%  up to 3,372 USDT  lasted 83s  → ~8.30 profit
-  USDT→BNB→THB→USDT              +0.101%  up to 3,372 USDT  lasted 40s  → ~3.42 profit
-  USDT→BNB→THB→USDT              +0.035%  up to 3,371 USDT  lasted 9s  → ~1.17 profit
-  USDT→SOL→THB→USDT              +0.411%  up to 236 USDT  lasted 221s  → ~0.97 profit
-  USDT→XRP→THB→USDT              +0.021%  up to 3,294 USDT  lasted 2s  → ~0.71 profit
-  USDT→SOL→THB→USDT              +0.235%  up to 147 USDT  lasted 82s  → ~0.34 profit
-  USDT→XRP→THB→USDT              +0.015%  up to 1,470 USDT  lasted 5s  → ~0.22 profit
-  USDT→SOL→THB→USDT              +0.103%  up to 147 USDT  lasted 19s  → ~0.15 profit
-  USDT→SOL→THB→USDT              +0.030%  up to 147 USDT  lasted 2s  → ~0.04 profit
-  USDT→SOL→THB→USDT              +0.015%  up to 183 USDT  lasted 5s  → ~0.03 profit
+  USDT→SOL→THB→USDT              +0.412%  up to 1,198 USDT  lasted 98s  → ~4.94 profit
+  USDT→BTC→THB→USDT              +0.053%  up to 6,412 USDT  lasted 4s  → ~3.42 profit
+  USDT→SOL→THB→USDT              +0.768%  up to 291 USDT  lasted 519s  → ~2.23 profit
+  USDT→SOL→THB→USDT              +0.147%  up to 1,198 USDT  lasted 11s  → ~1.76 profit
+  USDT→SOL→THB→USDT              +0.080%  up to 1,198 USDT  lasted 18s  → ~0.96 profit
+  USDT→SOL→THB→USDT              +0.080%  up to 1,198 USDT  lasted 14s  → ~0.96 profit
+  USDT→SOL→THB→USDT              +0.064%  up to 1,198 USDT  lasted 7s  → ~0.77 profit
+  USDT→SOL→THB→USDT              +0.064%  up to 1,198 USDT  lasted 4s  → ~0.77 profit
+  USDT→BTC→THB→USDT              +0.086%  up to 581 USDT  lasted 6s  → ~0.50 profit
+  USDT→BTC→THB→USDT              +0.031%  up to 582 USDT  lasted 5s  → ~0.18 profit
 
 Reality check: you'd need to place 3 orders in well under a second, and pros see the same gaps first. Gaps lasting under 2 s are effectively unreachable from India.
