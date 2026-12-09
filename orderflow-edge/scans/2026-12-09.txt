@@ -1,0 +1,17 @@
+Binance price-error scan, 2026-12-09 00:44 UTC, via https://data-api.binance.vision/api/v3
+
+=== 1678 scans in 30 min (0 failed requests) ===
+9 opportunities; 9 with at least 10 USDT of depth at the quoted prices.
+Median length 17.0 s; median edge 0.010%
+Top 10 by edge × size:
+  USDT→BNB→THB→USDT              +0.052%  up to 40 USDT  lasted 105s  → ~0.02 profit
+  USDT→BNB→THB→USDT              +0.027%  up to 40 USDT  lasted 16s  → ~0.01 profit
+  USDT→BNB→THB→USDT              +0.014%  up to 40 USDT  lasted 24s  → ~0.01 profit
+  USDT→BNB→THB→USDT              +0.010%  up to 40 USDT  lasted 4s  → ~0.00 profit
+  USDT→BNB→THB→USDT              +0.010%  up to 40 USDT  lasted 12s  → ~0.00 profit
+  USDT→BNB→THB→USDT              +0.010%  up to 40 USDT  lasted 19s  → ~0.00 profit
+  USDT→BNB→THB→USDT              +0.007%  up to 40 USDT  lasted 17s  → ~0.00 profit
+  USDT→BNB→THB→USDT              +0.005%  up to 40 USDT  lasted 27s  → ~0.00 profit
+  USDT→BNB→THB→USDT              +0.003%  up to 40 USDT  lasted 9s  → ~0.00 profit
+
+Reality check: you'd need to place 3 orders in well under a second, and pros see the same gaps first. Gaps lasting under 2 s are effectively unreachable from India.
