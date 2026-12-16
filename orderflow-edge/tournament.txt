@@ -1,14 +1,14 @@
-BTCUSDT: 1840 days, 2021-12-01 → 2026-12-14
-ETHUSDT: 1840 days, 2021-12-01 → 2026-12-14
-SOLUSDT: 1840 days, 2021-12-01 → 2026-12-14
-BNBUSDT: 1840 days, 2021-12-01 → 2026-12-14
-XRPUSDT: 1840 days, 2021-12-01 → 2026-12-14
-DOGEUSDT: 1840 days, 2021-12-01 → 2026-12-14
-ADAUSDT: 1840 days, 2021-12-01 → 2026-12-14
-LINKUSDT: 1840 days, 2021-12-01 → 2026-12-14
-LTCUSDT: 1840 days, 2021-12-01 → 2026-12-14
-TRXUSDT: 1840 days, 2021-12-01 → 2026-12-14
-🏁 Strategy tournament · paper ₹8,000 each · day 43 (since 2026-11-01) · data to 2026-12-14
+BTCUSDT: 1841 days, 2021-12-01 → 2026-12-15
+ETHUSDT: 1841 days, 2021-12-01 → 2026-12-15
+SOLUSDT: 1841 days, 2021-12-01 → 2026-12-15
+BNBUSDT: 1841 days, 2021-12-01 → 2026-12-15
+XRPUSDT: 1841 days, 2021-12-01 → 2026-12-15
+DOGEUSDT: 1841 days, 2021-12-01 → 2026-12-15
+ADAUSDT: 1841 days, 2021-12-01 → 2026-12-15
+LINKUSDT: 1841 days, 2021-12-01 → 2026-12-15
+LTCUSDT: 1841 days, 2021-12-01 → 2026-12-15
+TRXUSDT: 1841 days, 2021-12-01 → 2026-12-15
+🏁 Strategy tournament · paper ₹8,000 each · day 44 (since 2026-11-01) · data to 2026-12-15
 
 #  strategy                             value    total   today   backtest: CAGR / worst drop
 1  RSI-2 dip buyer (BTC/ETH)            8,173   +2.17%  +0.00%   7.1% / -15.9%
@@ -16,7 +16,7 @@ TRXUSDT: 1840 days, 2021-12-01 → 2026-12-14
 3  Combo trend (tested winner)          7,745   -3.19%  +0.00%   25.1% / -26.8%
 4  Volatility-sized trend               7,650   -4.38%  +0.00%   24.5% / -25.9%
 5  Top-1 moonshot (aggressive)          7,527   -5.91%  +0.00%   15.2% / -67.0%
-6  Equal-weight hold (10 coins)         5,313  -33.59%  +0.62%   32.2% / -62.9%
-7  Buy & hold BTC                       4,908  -38.64%  -0.05%   38.0% / -53.0%
+6  Equal-weight hold (10 coins)         5,129  -35.89%  -3.46%   32.2% / -62.9%
+7  Buy & hold BTC                       4,717  -41.04%  -3.91%   38.0% / -53.0%
 
 A few weeks of results are mostly luck; judge after 2–3 months. Paper only, not financial advice.
