@@ -1,18 +1,10 @@
-Binance price-error scan, 2026-12-16 07:14 UTC, via https://data-api.binance.vision/api/v3
+Binance price-error scan, 2026-12-17 19:04 UTC, via https://data-api.binance.vision/api/v3
 
-=== 1185 scans in 30 min (0 failed requests) ===
-26 opportunities; 13 with at least 10 USDT of depth at the quoted prices.
-Median length 9.2 s; median edge 0.055%
+=== 1793 scans in 30 min (0 failed requests) ===
+2 opportunities; 2 with at least 10 USDT of depth at the quoted prices.
+Median length 19.9 s; median edge 0.148%
 Top 10 by edge × size:
-  USDT→THB→SOL→USDT              +3.942%  up to 15,566 USDT  lasted 3s  → ~613.61 profit
-  USDT→THB→SOL→USDT              +0.419%  up to 39,709 USDT  lasted 177s  → ~166.24 profit
-  USDT→HEI→TRY→USDT              +1.198%  up to 311 USDT  lasted 4s  → ~3.72 profit
-  USDT→W→USDC→USDT               +0.718%  up to 104 USDT  lasted 3s  → ~0.74 profit
-  USDT→BNB→THB→USDT              +0.392%  up to 142 USDT  lasted 459s  → ~0.56 profit
-  USDT→TRUMP→U→USDT              +0.047%  up to 99 USDT  lasted 3s  → ~0.05 profit
-  USDT→TRY→PNUT→USDT             +0.270%  up to 16 USDT  lasted 3s  → ~0.04 profit
-  USDT→TRY→HEI→USDT              +0.335%  up to 12 USDT  lasted 2s  → ~0.04 profit
-  USDT→TRY→PNUT→USDT             +0.302%  up to 13 USDT  lasted 3s  → ~0.04 profit
-  USDT→BNB→THB→USDT              +0.007%  up to 142 USDT  lasted 4s  → ~0.01 profit
+  USDT→TRY→HEI→USDT              +0.148%  up to 13 USDT  lasted 8s  → ~0.02 profit
+  USDT→TRY→HEI→USDT              +0.003%  up to 13 USDT  lasted 20s  → ~0.00 profit
 
 Reality check: you'd need to place 3 orders in well under a second, and pros see the same gaps first. Gaps lasting under 2 s are effectively unreachable from India.
