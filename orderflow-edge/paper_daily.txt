@@ -1527,3 +1527,33 @@ CASH        100.0%       8,000
 
 P&L today: +0 INR · total: -255 INR (-3.19%) · value 7,745
 Paper trading: 49 days logged since 2026-10-30, value 7,745 (-3.19%)
+===== 2026-12-20 06:27 UTC =====
+BTCUSDT: 749 days, 2024-12-01 → 2026-12-19
+ETHUSDT: 749 days, 2024-12-01 → 2026-12-19
+SOLUSDT: 749 days, 2024-12-01 → 2026-12-19
+BNBUSDT: 749 days, 2024-12-01 → 2026-12-19
+XRPUSDT: 749 days, 2024-12-01 → 2026-12-19
+DOGEUSDT: 749 days, 2024-12-01 → 2026-12-19
+ADAUSDT: 749 days, 2024-12-01 → 2026-12-19
+LINKUSDT: 749 days, 2024-12-01 → 2026-12-19
+LTCUSDT: 749 days, 2024-12-01 → 2026-12-19
+TRXUSDT: 749 days, 2024-12-01 → 2026-12-19
+
+Combo strategy · signals from the 2026-12-19 daily close · capital 8,000
+BTC trend filter: OFF — altcoins go to cash
+
+coin        target      amount   action
+BTC           0.0%           0   —
+ETH           0.0%           0   —
+SOL           0.0%           0   —
+BNB           0.0%           0   —
+XRP           0.0%           0   —
+DOGE          0.0%           0   —
+ADA           0.0%           0   —
+LINK          0.0%           0   —
+LTC           0.0%           0   —
+TRX           0.0%           0   —
+CASH        100.0%       8,000
+
+P&L today: +0 INR · total: -255 INR (-3.19%) · value 7,745
+Paper trading: 50 days logged since 2026-10-30, value 7,745 (-3.19%)
