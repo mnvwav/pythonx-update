@@ -1,14 +1,5 @@
-Binance price-error scan, 2026-12-19 18:16 UTC, via https://data-api.binance.vision/api/v3
+Binance price-error scan, 2026-12-20 18:23 UTC, via https://data-api.binance.vision/api/v3
 
-=== 1562 scans in 30 min (0 failed requests) ===
-6 opportunities; 3 with at least 10 USDT of depth at the quoted prices.
-Median length 39.1 s; median edge 0.083%
-Top 10 by edge × size:
-  USDT→MOVR→TRY→USDT             +0.083%  up to 137 USDT  lasted 29s  → ~0.11 profit
-  USDT→MOVR→TRY→USDT             +0.083%  up to 122 USDT  lasted 100s  → ~0.10 profit
-  USDT→USDC→HEI→USDT             +0.696%  up to 1 USDT  lasted 39s  → ~0.01 profit
-  USDT→USDC→HEI→USDT             +0.695%  up to 1 USDT  lasted 231s  → ~0.01 profit
-  USDT→HEI→TRY→USDT              +0.028%  up to 15 USDT  lasted 19s  → ~0.00 profit
-  USDT→HEI→TRY→USDT              +0.028%  up to 10 USDT  lasted 8s  → ~0.00 profit
-
-Reality check: you'd need to place 3 orders in well under a second, and pros see the same gaps first. Gaps lasting under 2 s are effectively unreachable from India.
+=== 1454 scans in 30 min (0 failed requests) ===
+No loop beat 0.30% of fees even once. Best loop: -0.024% after fees.
+Verdict: no price errors a retail bot could catch at this fee level.
