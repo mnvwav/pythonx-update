@@ -1,18 +1,12 @@
-Binance price-error scan, 2026-12-21 22:17 UTC, via https://data-api.binance.vision/api/v3
+Binance price-error scan, 2026-12-22 20:29 UTC, via https://data-api.binance.vision/api/v3
 
-=== 1716 scans in 30 min (0 failed requests) ===
-18 opportunities; 13 with at least 10 USDT of depth at the quoted prices.
-Median length 5.5 s; median edge 0.102%
+=== 1563 scans in 30 min (0 failed requests) ===
+4 opportunities; 2 with at least 10 USDT of depth at the quoted prices.
+Median length 2.4 s; median edge 0.110%
 Top 10 by edge × size:
-  USDT→TRY→HEI→USDT              +0.648%  up to 633 USDT  lasted 51s  → ~4.10 profit
-  USDT→TRY→HEI→USDT              +0.145%  up to 570 USDT  lasted 6s  → ~0.82 profit
-  USDT→TRY→HEI→USDT              +0.102%  up to 218 USDT  lasted 38s  → ~0.22 profit
-  USDT→TRY→MOVR→USDT             +0.858%  up to 13 USDT  lasted 5s  → ~0.11 profit
-  USDT→TRY→HEI→USDT              +0.697%  up to 13 USDT  lasted 4s  → ~0.09 profit
-  USDT→TRY→HEI→USDT              +0.447%  up to 20 USDT  lasted 2s  → ~0.09 profit
-  USDT→TRY→MOVR→USDT             +0.032%  up to 148 USDT  lasted 2s  → ~0.05 profit
-  USDT→TRY→MOVR→USDT             +0.032%  up to 98 USDT  lasted 2s  → ~0.03 profit
-  USDT→TRY→HEI→USDT              +0.145%  up to 20 USDT  lasted 21s  → ~0.03 profit
-  USDT→TRY→HEI→USDT              +0.102%  up to 20 USDT  lasted 6s  → ~0.02 profit
+  USDT→TRY→BAR→USDT              +3.757%  up to 139 USDT  lasted 2s  → ~5.23 profit
+  USDT→THB→BTC→USDT              +0.072%  up to 246 USDT  lasted 2s  → ~0.18 profit
+  USDT→ARS→BTC→USDT              +0.110%  up to 5 USDT  lasted 2s  → ~0.01 profit
+  USDT→ARS→BTC→USDT              +0.039%  up to 6 USDT  lasted 4s  → ~0.00 profit
 
 Reality check: you'd need to place 3 orders in well under a second, and pros see the same gaps first. Gaps lasting under 2 s are effectively unreachable from India.
